@@ -1,0 +1,8 @@
+{
+  "name": "AKUNTABLE ERP & POS",
+  "description": "Integrated Accounting, Financial Management, Inventory, Sales, Purchasing, POS & Customizable Business Management Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
